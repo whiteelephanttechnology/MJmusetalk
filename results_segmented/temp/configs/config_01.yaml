@@ -1,0 +1,10 @@
+audio_clips: results_segmented\temp\segments\audio_clips_01
+avator_1:
+  audio_clips:
+    audio_0: data/audio/nina-audio1.mp3
+  bbox_shift: 5
+  preparation: true
+  video_path: data/video/nina-5sec.mp4
+fps: 25
+preparation: true
+video_path: C:\Nina -MuseTalk\data\video\nina-5sec.mp4

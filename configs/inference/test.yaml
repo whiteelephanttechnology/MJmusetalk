@@ -1,0 +1,4 @@
+task_0:
+ video_path: "data/video/nina.mp4"
+ audio_path: "data/audio/nina-audio1.mp3"
+

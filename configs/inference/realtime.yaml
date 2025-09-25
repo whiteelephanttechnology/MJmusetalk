@@ -1,0 +1,6 @@
+avator_1:
+  preparation: true
+  bbox_shift: 5
+  video_path: data/video/nina-5sec.mp4
+  audio_clips:
+    audio_0: data/audio/nina-audio1.mp3
